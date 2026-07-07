@@ -88,6 +88,7 @@ O código aberto detalhado neste relatório acadêmico foca exclusivamente no mo
 
 * **Módulo de Visão Computacional (Público):** [https://github.com/Jacsonrn/auto-framing-engine](https://github.com/Jacsonrn/auto-framing-engine)
 * **Ecossistema Completo do Seletor (Privado):** [https://github.com/Jacsonrn/seletortiktok](https://github.com/Jacsonrn/seletortiktok)
+* **Video:** [https://drive.google.com/file/d/1PXMj6cyuXhkwRSMHPCRup0RCrU9doSwy/view?usp=sharing](https://drive.google.com/file/d/1PXMj6cyuXhkwRSMHPCRup0RCrU9doSwy/view?usp=sharing)
 
 ## 6. Referências e Bibliotecas
 * Goodfellow, I., Bengio, Y., & Courville, A. *Deep learning*. MIT press, 2016.
